@@ -1,1 +1,12 @@
-
+// original div image
+.imghover {    
+   margin-left: auto;    
+   margin-right: auto;    
+   width: 533px;    
+   height: 942px;    
+   background-image: url("IMAGES/rose.png")
+}
+// new div image on hover (takes the same attributes as above)
+.imghover:hover {    
+   background-image: url("IMAGES/rose2.png")
+}
